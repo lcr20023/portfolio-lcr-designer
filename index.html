@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Portfólio de Luis Carlos — LCR Designer. Design gráfico, diagramação, redes sociais e front-end. Valparaíso de Goiás / Brasília, DF.">
-<link rel="icon" href="logo-rodape.png"> <link rel="shortcut icon" type="imagex/png" href="./images/logo-rodape.png">
+<link rel="icon" type="image/png" href="logo-rodape.png">
+<meta property="og:image" content="https://lcr20023.github.io/portfolio-lcr-designer/logo-rodape.png">
 <title>Portfólio LCR Designer — LCR Designer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,8 +41,9 @@ h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.05;margin:0;letter-spacing
 header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(7,10,18,.78);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;gap:16px;min-height:64px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-height:44px}
-.mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-family:Archivo;font-weight:900;font-size:15px;color:#0a0f1c;
-  background:linear-gradient(135deg,var(--gold),#ffe1a1 45%,#c98a1b);box-shadow:0 8px 24px rgba(245,185,66,.35)}
+.mark{width:44px;height:44px;border-radius:12px;object-fit:cover;display:block;box-shadow:0 8px 24px rgba(46,123,255,.45)}
+.foot-logo{display:flex;align-items:center;gap:14px}
+.foot-logo img{width:52px;height:52px;border-radius:14px;object-fit:cover;display:block;box-shadow:0 8px 24px rgba(46,123,255,.4)}
 .brand b{font-family:Archivo;font-size:17px;letter-spacing:.02em;display:block;line-height:1.1}
 .brand>span:last-child span{font-size:11.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
 .navlinks{display:flex;gap:4px;align-items:center}
@@ -254,7 +256,7 @@ footer{padding:44px 0 54px;color:var(--muted2);font-size:14px}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio" aria-label="LCR Designer — início">
-      <span class="mark" aria-hidden="true">LCR</span>
+      <img class="mark" src="logo-rodape.png" alt="Logo LCR Designer" width="44" height="44">
       <span><b>LCR DESIGNER</b><span>Luis Carlos</span></span>
     </a>
     <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
@@ -700,7 +702,7 @@ footer{padding:44px 0 54px;color:var(--muted2);font-size:14px}
 
 <footer>
   <div class="wrap foot">
-    <span><b style="color:var(--text)">LCR Designer</b> — Luis Carlos · Design gráfico, diagramação, redes sociais e front-end</span>
+    <span class="foot-logo"><img src="logo-rodape.png" alt="Logo LCR Designer" width="52" height="52" loading="lazy"><span><b style="color:var(--text)">LCR Designer</b> — Luis Carlos · Design gráfico, diagramação, redes sociais e front-end</span></span>
     <span>Valparaíso de Goiás / Brasília – DF · Atendimento home office para todo o Brasil</span>
   </div>
 </footer>
