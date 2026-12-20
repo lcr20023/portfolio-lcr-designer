@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Portfólio de Luis Carlos — LCR Designer. Design gráfico, diagramação, redes sociais e front-end. Valparaíso de Goiás / Brasília, DF.">
+<link rel="icon" href="data:,">
+<title>Portfólio LCR Designer — Luis Carlos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070a12; --bg2:#0b101d; --panel:rgba(255,255,255,.045); --panel2:rgba(255,255,255,.07);
+  --line:rgba(255,255,255,.11); --text:#f3f6fc; --muted:#a9b4c8; --muted2:#7e8aa0;
+  --blue:#2e7bff; --cyan:#39d5ff; --gold:#f5b942; --orange:#ff6b35; --purple:#9b6bff; --green:#2fd68f; --red:#ff3b4e;
+  --radius:20px; --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.6;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+   radial-gradient(900px 520px at 85% -10%,rgba(46,123,255,.28),transparent 60%),
+   radial-gradient(760px 480px at -10% 22%,rgba(155,107,255,.18),transparent 60%),
+   radial-gradient(700px 500px at 55% 110%,rgba(245,185,66,.10),transparent 60%),
+   linear-gradient(180deg,#070a12,#0a0f1c 45%,#070a12)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:linear-gradient(180deg,black,transparent 70%)}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.05;margin:0;letter-spacing:-.02em}
+.mono{font-family:"JetBrains Mono",monospace}
+
+/* ---------- Nav ---------- */
+header{position:sticky;top:0;z-index:50;backdrop-filter:blur(16px);background:rgba(7,10,18,.78);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-height:44px}
+.mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-family:Archivo;font-weight:900;font-size:15px;color:#0a0f1c;
+  background:linear-gradient(135deg,var(--gold),#ffe1a1 45%,#c98a1b);box-shadow:0 8px 24px rgba(245,185,66,.35)}
+.brand b{font-family:Archivo;font-size:17px;letter-spacing:.02em;display:block;line-height:1.1}
+.brand>span:last-child span{font-size:11.5px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.navlinks{display:flex;gap:4px;align-items:center}
+.navlinks a{text-decoration:none;color:var(--muted);font-weight:600;font-size:14.5px;padding:12px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+.navlinks a:hover{color:var(--text);background:var(--panel2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 22px;border-radius:14px;
+  font-weight:800;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#ffcf6b);color:#1a1204;box-shadow:0 10px 28px rgba(245,185,66,.30)}
+.btn-gold:hover{box-shadow:0 14px 34px rgba(245,185,66,.45)}
+.btn-ghost{background:var(--panel);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{background:var(--panel2)}
+.btn-wa{background:linear-gradient(135deg,#1eb85c,#2fd68f);color:#04150b;box-shadow:0 10px 28px rgba(47,214,143,.28)}
+.nav .btn{min-height:44px;padding:10px 18px}
+.menu-btn{display:none;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:12px;width:44px;height:44px;font-size:20px;cursor:pointer}
+
+/* ---------- Hero ---------- */
+.hero{padding-top:64px;padding-bottom:30px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;
+  background:var(--panel);font-size:13px;font-weight:700;color:var(--muted)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(47,214,143,.18)}
+h1{font-size:clamp(40px,6.2vw,68px);font-weight:900;margin:22px 0 6px;text-transform:uppercase}
+h1 .metal{background:linear-gradient(180deg,#fff 15%,#c9d6ee 38%,#6f82a6 52%,#e8effc 68%,#93a7c9);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .gold{background:linear-gradient(180deg,#fff3d6,#f5b942 45%,#a96f0d 70%,#ffd97a);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.roles{font-family:Archivo;font-weight:700;font-size:clamp(16px,2.4vw,21px);color:var(--cyan);letter-spacing:.01em;margin:10px 0 0}
+.roles span{color:var(--muted2);font-weight:500}
+.lede{color:var(--muted);font-size:17px;max-width:56ch;margin:18px 0 0}
+.lede b{color:var(--text)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--muted2);font-size:14px;font-weight:600}
+.hero-meta span{display:inline-flex;gap:7px;align-items:center}
+
+/* hero collage */
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tile{border:1px solid var(--line);border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));
+  padding:18px;min-height:168px;position:relative;overflow:hidden;backdrop-filter:blur(8px)}
+.tile small{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted2);margin-bottom:12px}
+.tile-logo{background:radial-gradient(300px 200px at 80% 0%,rgba(245,185,66,.35),transparent),linear-gradient(160deg,#1a1405,#0d0a04)}
+.tile-logo .big{font-family:Archivo;font-weight:900;font-size:44px;line-height:.95}
+.tile-logo .big em{font-style:normal;color:var(--gold)}
+.tile-logo p{margin:8px 0 0;color:var(--muted);font-size:13.5px}
+.tile-edit{background:linear-gradient(160deg,#101827,#0a0f1c)}
+.spread{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.spread .page{background:#eef1f7;border-radius:6px;padding:10px;min-height:92px}
+.spread .page b{color:#101827;font-family:Archivo;font-size:15px;line-height:1.15;display:block}
+.spread .lines{margin-top:8px;display:grid;gap:5px}
+.spread .lines i{height:5px;border-radius:3px;background:#c3cbdb;display:block}
+.spread .lines i:nth-child(2){width:82%}.spread .lines i:nth-child(3){width:64%}
+.spread .photo{border-radius:6px;background:linear-gradient(140deg,var(--blue),var(--purple));min-height:92px;position:relative}
+.spread .photo::after{content:"";position:absolute;inset:auto 10px 10px 10px;height:8px;border-radius:4px;background:rgba(255,255,255,.75)}
+.tile-social{background:radial-gradient(280px 200px at 0% 0%,rgba(255,59,78,.32),transparent),linear-gradient(160deg,#1c0b12,#0d070c)}
+.phone{width:86px;margin:0 auto;border:2px solid rgba(255,255,255,.35);border-radius:16px;padding:8px 7px;background:rgba(0,0,0,.45)}
+.phone .scr{border-radius:10px;background:linear-gradient(170deg,#2e7bff,#9b6bff 60%,#ff6b35);height:104px;position:relative}
+.phone .scr::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:24px;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.tile-code{background:linear-gradient(160deg,#07131c,#050a10)}
+.code{font-family:"JetBrains Mono",monospace;font-size:12.5px;line-height:1.75;color:#9fd8ff;white-space:pre-wrap;word-break:break-word}
+.code .k{color:#ff9ecb}.code .s{color:#ffd97a}.code .t{color:#7ef0c1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.stat{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:20px}
+.stat b{font-family:Archivo;font-size:34px;font-weight:900;display:block;line-height:1}
+.stat b em{font-style:normal;color:var(--gold)}
+.stat span{color:var(--muted);font-size:13.5px;font-weight:600;display:block;margin-top:7px}
+
+/* ---------- Sections ---------- */
+section{padding:64px 0 8px}
+.sec-head{max-width:720px;margin-bottom:30px}
+.sec-tag{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan)}
+h2{font-size:clamp(30px,4.4vw,44px);font-weight:900;margin-top:10px}
+h2 em{font-style:normal;color:var(--gold)}
+.sec-head p{color:var(--muted);margin:14px 0 0;font-size:16.5px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.svc{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:28px;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--ac,var(--blue))}
+.svc .ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:var(--panel2);border:1px solid var(--line)}
+.svc h3{font-size:23px;font-weight:800;margin:18px 0 8px}
+.svc>p{color:var(--muted);margin:0;font-size:15.5px}
+.svc ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.25);color:#d6deee}
+.svc .years{position:absolute;top:24px;right:26px;text-align:right}
+.svc .years b{font-family:Archivo;font-size:26px;color:var(--ac,var(--blue));display:block;line-height:1}
+.svc .years span{font-size:11px;color:var(--muted2);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+
+/* filters + projects */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.filter{min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);
+  color:var(--muted);font-weight:800;font-size:14px;cursor:pointer;font-family:inherit}
+.filter:hover{color:var(--text)}
+.filter[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold),#ffcf6b);color:#1a1204;border-color:transparent}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.proj{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+.proj[hidden]{display:none}
+.proj .cover{height:168px;position:relative;display:grid;place-items:center;overflow:hidden;text-align:center;padding:20px}
+.proj .cover .glyph{font-family:Archivo;font-weight:900;font-size:40px;line-height:1.02;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+.proj .cover .sub{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.85;margin-top:8px}
+.proj .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.proj .body{padding:20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.proj .cat{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.proj h3{font-size:20px;font-weight:800}
+.proj p{color:var(--muted);font-size:14.5px;margin:0;flex:1}
+.proj .tags{display:flex;flex-wrap:wrap;gap:6px}
+.proj .tags span{font-size:12px;font-weight:700;color:#c8d3e8;background:rgba(0,0,0,.3);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.proj a.open{margin-top:6px;font-weight:800;color:var(--gold);text-decoration:none;display:inline-flex;align-items:center;min-height:40px}
+.proj a.open:hover{text-decoration:underline}
+.c-radio{background:radial-gradient(320px 200px at 50% 0%,rgba(255,59,78,.5),transparent),#12060a}
+.c-yt{background:radial-gradient(320px 200px at 50% 0%,rgba(255,0,60,.42),transparent),linear-gradient(150deg,#1c0710,#0c0508)}
+.c-tt{background:linear-gradient(135deg,#0b2a33,#120b26 55%,#2a0b18)}
+.c-ig{background:linear-gradient(135deg,#3b1d6e,#a4136e 55%,#e8762c)}
+.c-army{background:linear-gradient(150deg,#123324,#0a1a12 60%,#1d2b12)}
+.c-excel{background:linear-gradient(150deg,#06351f,#04220f)}
+.c-aurora{background:radial-gradient(260px 180px at 70% 10%,rgba(245,185,66,.5),transparent),linear-gradient(150deg,#1b1040,#0a0620)}
+.c-choco{background:linear-gradient(150deg,#3a1c0e,#1c0d06)}
+.c-memoria{background:linear-gradient(150deg,#2c2145,#140f28)}
+.c-curso{background:linear-gradient(150deg,#0c2f4a,#071c2e)}
+.c-kids{background:linear-gradient(135deg,#0e4d6e,#14666b 55%,#7a5c12)}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:step}
+.step{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:22px 18px}
+.step b.num{font-family:Archivo;font-weight:900;font-size:15px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));color:#04121f}
+.step h3{font-size:17px;margin:14px 0 6px}
+.step p{color:var(--muted);font-size:13.5px;margin:0}
+
+/* timeline + tools */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.card{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:28px}
+.card h3{font-size:21px;font-weight:800;margin-bottom:20px}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(180deg,var(--gold),var(--blue),var(--purple))}
+.tl li{position:relative;padding:0 0 24px 34px}
+.tl li:last-child{padding-bottom:2px}
+.tl li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--gold)}
+.tl b{display:block;font-size:16px}
+.tl .when{font-family:"JetBrains Mono",monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+.tl p{color:var(--muted);font-size:14.5px;margin:5px 0 0}
+.tool-group{margin-bottom:22px}
+.tool-group:last-child{margin-bottom:0}
+.tool-group h4{margin:0 0 11px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted2);font-family:"JetBrains Mono",monospace;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:11px;background:rgba(0,0,0,.3);border:1px solid var(--line)}
+.chips span.hot{border-color:rgba(245,185,66,.55);color:#ffd97a}
+
+/* differentials */
+.diffs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.diff{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:26px}
+.diff .ico{font-size:28px}
+.diff h3{font-size:19px;margin:14px 0 8px}
+.diff p{color:var(--muted);font-size:15px;margin:0}
+
+/* contact */
+.contact{margin:72px 0 0;border:1px solid rgba(245,185,66,.35);border-radius:26px;padding:clamp(28px,5vw,52px);
+  background:radial-gradient(700px 340px at 85% 0%,rgba(245,185,66,.20),transparent 60%),
+             radial-gradient(600px 320px at 0% 100%,rgba(46,123,255,.22),transparent 60%),var(--panel)}
+.contact h2{max-width:16ch}
+.contact p{color:var(--muted);max-width:58ch;font-size:16.5px}
+.contact-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.socials{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+.social{border:1px solid var(--line);border-radius:16px;background:rgba(0,0,0,.28);padding:18px;text-decoration:none;min-height:44px}
+.social:hover{background:var(--panel2)}
+.social small{display:block;color:var(--muted2);font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.social b{display:block;margin-top:5px;font-size:15.5px;word-break:break-word}
+.copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px;color:var(--muted);font-size:15px}
+.copy-btn{min-height:44px;padding:10px 18px;border-radius:12px;border:1px solid var(--line);background:var(--panel);
+  color:var(--text);font-weight:800;cursor:pointer;font-family:inherit;font-size:14px}
+footer{padding:44px 0 54px;color:var(--muted2);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;border-top:1px solid var(--line);padding-top:26px}
+
+.reveal{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .projects{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .diffs{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .socials{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+  .navlinks{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:rgba(7,10,18,.97);border-bottom:1px solid var(--line);padding:12px 20px 18px}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:13px 12px}
+  .nav .btn{display:none}
+  .menu-btn{display:grid;place-items:center}
+  .hero{padding-top:40px}
+  .services{grid-template-columns:1fr}
+  .projects{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:1fr}
+  section{padding-top:48px}
+}
+@media (max-width:420px){
+  .collage{grid-template-columns:1fr 1fr;gap:10px}
+  .tile{min-height:150px;padding:14px}
+  .tile-logo .big{font-size:32px}
+  .socials{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="LCR Designer — início">
+      <span class="mark" aria-hidden="true">LCR</span>
+      <span><b>LCR DESIGNER</b><span>Luis Carlos</span></span>
+    </a>
+    <nav class="navlinks" id="navlinks" aria-label="Navegação principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-gold" href="https://wa.me/5561981473028?text=Ol%C3%A1%2C%20Luis!%20Vi%20seu%20portf%C3%B3lio%20LCR%20Designer%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Pedir orçamento</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="navlinks">☰</button>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i> Disponível para projetos e freelas home office</span>
+        <h1><span class="metal">Luis</span><br><span class="gold">Carlos</span></h1>
+        <p class="roles">Designer Gráfico <span>•</span> Diagramador <span>•</span> Redes Sociais <span>•</span> Front-End</p>
+        <p class="lede">Sou o <b>Luis Carlos</b>, da <b>LCR Designer</b>. Há <b>16 anos</b> transformo ideias em peças que chamam atenção: identidade visual, material editorial diagramado com capricho, conteúdo para redes sociais e sites e aplicativos web rápidos — inclusive em <b>arquivo único, que funciona até sem internet</b>.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#projetos">Ver projetos ↓</a>
+          <a class="btn btn-wa" href="https://wa.me/5561981473028?text=Ol%C3%A1%2C%20Luis!%20Vi%20seu%20portf%C3%B3lio%20LCR%20Designer%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+        <div class="hero-meta">
+          <span>📍 Valparaíso de Goiás / Brasília – DF</span>
+          <span>🎓 Graduando em Design Digital</span>
+          <span>🪖 31 anos de Exército Brasileiro</span>
+        </div>
+      </div>
+
+      <div class="collage" aria-hidden="true">
+        <div class="tile tile-logo">
+          <small>Identidade visual</small>
+          <div class="big">LCR<em>.</em></div>
+          <p>Logos e marcas com tipografia forte e acabamento premium.</p>
+        </div>
+        <div class="tile tile-edit">
+          <small>Diagramação</small>
+          <div class="spread">
+            <div class="page"><b>Revista &amp; catálogo</b><div class="lines"><i></i><i></i><i></i></div></div>
+            <div class="photo"></div>
+          </div>
+        </div>
+        <div class="tile tile-social">
+          <small>Redes sociais</small>
+          <div class="phone"><div class="scr"></div></div>
+        </div>
+        <div class="tile tile-code">
+          <small>Front-end</small>
+          <div class="code"><span class="k">&lt;section</span> <span class="t">class</span>=<span class="s">"hero"</span><span class="k">&gt;</span>
+  design + código
+  <span class="k">&lt;button&gt;</span>Vamos criar?<span class="k">&lt;/button&gt;</span>
+<span class="k">&lt;/section&gt;</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>16<em> anos</em></b><span>de design gráfico</span></div>
+      <div class="stat"><b>8<em> anos</em></b><span>de web design e front-end</span></div>
+      <div class="stat"><b>3<em> anos</em></b><span>de gestão de redes sociais</span></div>
+      <div class="stat"><b>4<em> frentes</em></b><span>design, editorial, social e web — num profissional só</span></div>
+    </div>
+  </div>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">O que eu faço</span>
+        <h2>Quatro frentes, <em>um só padrão</em>: acabamento profissional</h2>
+        <p>Do logo ao site, do panfleto ao Reels: você não precisa contratar quatro profissionais. Eu cuido da peça inteira, do conceito ao arquivo final pronto para usar.</p>
+      </div>
+
+      <div class="services">
+        <article class="svc reveal" style="--ac:var(--gold)">
+          <div class="years"><b>16</b><span>anos</span></div>
+          <div class="ico" aria-hidden="true">🎨</div>
+          <h3>Design Gráfico &amp; Identidade Visual</h3>
+          <p>Marcas e peças com presença: tipografia bem escolhida, cor com intenção e aquele acabamento que faz a empresa parecer maior do que é.</p>
+          <ul>
+            <li>Logotipos</li><li>Identidade visual completa</li><li>Flyers e panfletos</li>
+            <li>Banners e fachadas</li><li>Capas e thumbnails</li><li>Restauração de fotos</li>
+          </ul>
+        </article>
+
+        <article class="svc reveal" style="--ac:var(--cyan)">
+          <div class="years"><b>Editorial</b><span>diagramação</span></div>
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>Diagramação Editorial</h3>
+          <p>Publicações organizadas, legíveis e bonitas de folhear — com grade, hierarquia e alinhamento milimétrico, do miolo à capa.</p>
+          <ul>
+            <li>Revistas e jornais</li><li>Catálogos</li><li>Apostilas e e-books</li>
+            <li>Relatórios</li><li>Apresentações</li><li>Material de curso</li>
+          </ul>
+        </article>
+
+        <article class="svc reveal" style="--ac:var(--red)">
+          <div class="years"><b>3</b><span>anos</span></div>
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>Redes Sociais &amp; Conteúdo</h3>
+          <p>Conteúdo que para o dedo no feed: artes, vídeos verticais, capas e campanhas para TikTok, Instagram, YouTube e Facebook — com rotina de postagem.</p>
+          <ul>
+            <li>Artes para feed e Stories</li><li>Reels e Shorts</li><li>Thumbnails 16:9</li>
+            <li>Vinhetas e propagandas</li><li>Bio e identidade do perfil</li><li>Calendário de conteúdo</li>
+          </ul>
+        </article>
+
+        <article class="svc reveal" style="--ac:var(--purple)">
+          <div class="years"><b>8</b><span>anos</span></div>
+          <div class="ico" aria-hidden="true">💻</div>
+          <h3>Front-End &amp; Web Design</h3>
+          <p>Sites e aplicativos web leves e responsivos. Especialidade: ferramentas em <b>HTML5 de arquivo único</b>, que funcionam offline e sem mensalidade de servidor.</p>
+          <ul>
+            <li>Sites institucionais</li><li>Landing pages</li><li>Dashboards e gráficos</li>
+            <li>Apps offline-first</li><li>WordPress</li><li>Portfólios e cardápios digitais</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section id="projetos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Projetos em destaque</span>
+        <h2>Trabalho real, <em>no ar</em> e em uso</h2>
+        <p>Canais que administro todos os dias, produtos digitais que desenvolvi e a experiência institucional de mais de três décadas. Filtre por área:</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrar projetos por área">
+        <button class="filter" data-filter="todos" aria-pressed="true">Todos</button>
+        <button class="filter" data-filter="design" aria-pressed="false">Design &amp; marca</button>
+        <button class="filter" data-filter="social" aria-pressed="false">Redes sociais</button>
+        <button class="filter" data-filter="web" aria-pressed="false">Web &amp; front-end</button>
+        <button class="filter" data-filter="editorial" aria-pressed="false">Editorial &amp; institucional</button>
+      </div>
+
+      <div class="projects" id="projects">
+        <article class="proj reveal" data-cat="design social web">
+          <div class="cover c-radio"><img src="data:image/jpeg;base64,/9j/4QC8RXhpZgAASUkqAAgAAAAGABIBAwABAAAAAQAAABoBBQABAAAAVgAAABsBBQABAAAAXgAAACgBAwABAAAAAgAAABMCAwABAAAAAQAAAGmHBAABAAAAZgAAAAAAAAAwAAAAAQAAADAAAAABAAAABgAAkAcABAAAADAyMTABkQcABAAAAAECAwAAoAcABAAAADAxMDABoAMAAQAAAP//AAACoAQAAQAAAJABAAADoAQAAQAAAJABAAAAAAAA/+EOzmh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8APD94cGFja2V0IGJlZ2luPSfvu78nIGlkPSdXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQnPz4KPHg6eG1wbWV0YSB4bWxuczp4PSdhZG9iZTpuczptZXRhLyc+CjxyZGY6UkRGIHhtbG5zOnJkZj0naHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyc+CgogPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9JycKICB4bWxuczpBdHRyaWI9J2h0dHA6Ly9ucy5hdHRyaWJ1dGlvbi5jb20vYWRzLzEuMC8nPgogIDxBdHRyaWI6QWRzPgogICA8cmRmOlNlcT4KICAgIDxyZGY6bGkgcmRmOnBhcnNlVHlwZT0nUmVzb3VyY2UnPgogICAgIDxBdHRyaWI6Q3JlYXRlZD4yMDI2LTEyLTA2PC9BdHRyaWI6Q3JlYXRlZD4KICAgICA8QXR0cmliOkRhdGE+eyZxdW90O2RvYyZxdW90OzomcXVvdDtEQUhjOUxMeklWZyZxdW90OywmcXVvdDt1c2VyJnF1b3Q7OiZxdW90O1VBRzczaUNqZUc0JnF1b3Q7LCZxdW90O2JyYW5kJnF1b3Q7OiZxdW90O0Rlc2lnbmVyIFBybyZxdW90O308L0F0dHJpYjpEYXRhPgogICAgIDxBdHRyaWI6RXh0SWQ+OTAzZDhkNWMtNjczOC00MDgxLWE1NjAtMTI0MGZmMWU1Nzg4PC9BdHRyaWI6RXh0SWQ+CiAgICAgPEF0dHJpYjpGYklkPjUyNTI2NTkxNDE3OTU4MDwvQXR0cmliOkZiSWQ+CiAgICAgPEF0dHJpYjpUb3VjaFR5cGU+MjwvQXR0cmliOlRvdWNoVHlwZT4KICAgIDwvcmRmOmxpPgogICA8L3JkZjpTZXE+CiAgPC9BdHRyaWI6QWRzPgogPC9yZGY6RGVzY3JpcHRpb24+CgogPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9JycKICB4bWxuczpkYz0naHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8nPgogIDxkYzp0aXRsZT4KICAgPHJkZjpBbHQ+CiAgICA8cmRmOmxpIHhtbDpsYW5nPSd4LWRlZmF1bHQnPkRlc2lnbiBzZW0gbm9tZSAtIDE8L3JkZjpsaT4KICAgPC9yZGY6QWx0PgogIDwvZGM6dGl0bGU+CiA8L3JkZjpEZXNjcmlwdGlvbj4KCiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0nJwogIHhtbG5zOnBkZj0naHR0cDovL25zLmFkb2JlLmNvbS9wZGYvMS4zLyc+CiAgPHBkZjpBdXRob3I+bHVpcyBjYXJsb3MgZG9zIHJlaXM8L3BkZjpBdXRob3I+CiA8L3JkZjpEZXNjcmlwdGlvbj4KCiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0nJwogIHhtbG5zOnhtcD0naHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyc+CiAgPHhtcDpDcmVhdG9yVG9vbD5DYW52YSBkb2M9REFIYzlMTHpJVmcgdXNlcj1VQUc3M2lDamVHNCBicmFuZD1EZXNpZ25lciBQcm88L3htcDpDcmVhdG9yVG9vbD4KIDwvcmRmOkRlc2NyaXB0aW9uPgo8L3JkZjpSREY+CjwveDp4bXBtZXRhPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAo8P3hwYWNrZXQgZW5kPSd3Jz8+/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgBkAGQAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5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" alt="Logo da LC Rádio: microfone vintage sobre as letras LC em prata e vermelho"></div>
+          <div class="body">
+            <span class="cat">Marca • Social • Web</span>
+            <h3>LC Rádio</h3>
+            <p>Rádio web eclética criada e operada por mim: identidade visual, vinhetas, propagandas em vídeo, divulgação diária nas redes e página de transmissão ao vivo com pedido de música.</p>
+            <div class="tags"><span>Identidade visual</span><span>Vídeo promocional</span><span>Streaming</span></div>
+            <a class="open" href="https://radio.wexon.com.br/s/lcradio" target="_blank" rel="noopener">Ouvir a LC Rádio ao vivo →</a>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="social design">
+          <div class="cover c-tt"><div><div class="glyph">@lcrdesigner<br>grafico</div><div class="sub">TikTok • fé e motivação</div></div></div>
+          <div class="body">
+            <span class="cat">Redes sociais</span>
+            <h3>Canal de fé no TikTok</h3>
+            <p>Canal de religião com cerca de 8,4 mil seguidores (dez/2026). Produzo e agendo 4 vídeos verticais por dia — imagem, passagem bíblica, narração e legenda — e cuido das respostas à audiência.</p>
+            <div class="tags"><span>Vídeo 9:16</span><span>Agendamento</span><span>Comunidade</span></div>
+            <a class="open" href="https://www.tiktok.com/@lcrdesignergrafico" target="_blank" rel="noopener">Ver o canal no TikTok →</a>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="social design">
+          <div class="cover c-yt"><div><div class="glyph">IAudio</div><div class="sub">YouTube • música</div></div></div>
+          <div class="body">
+            <span class="cat">Redes sociais • Design</span>
+            <h3>IAudio &amp; LC Músicas</h3>
+            <p>Canais de música no YouTube com capas, thumbnails cinematográficas 16:9 e Shorts promocionais. Também produzo as músicas e as artes de divulgação de cada lançamento.</p>
+            <div class="tags"><span>Thumbnails</span><span>Capas</span><span>Shorts</span></div>
+            <a class="open" href="https://youtube.com/@iaudiohub" target="_blank" rel="noopener">Ver o IAudio no YouTube →</a>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="social">
+          <div class="cover c-ig"><div><div class="glyph">@lcr20025</div><div class="sub">Instagram • Reels</div></div></div>
+          <div class="body">
+            <span class="cat">Redes sociais</span>
+            <h3>Instagrams LCR</h3>
+            <p>Gestão dos perfis @lcr20025 (LCR Designer), @lcr20023 (criador) e @reisluiscarlosdos (pessoal): bios otimizadas com link, Reels diários reaproveitados do TikTok, Stories e campanhas da LC Rádio.</p>
+            <div class="tags"><span>Reels</span><span>Stories</span><span>Campanhas</span></div>
+            <a class="open" href="https://www.instagram.com/lcr20025/" target="_blank" rel="noopener">Ver o @lcr20025 →</a>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="editorial web design">
+          <div class="cover c-army"><div><div class="glyph">DEC • DPIMA</div><div class="sub">Exército Brasileiro</div></div></div>
+          <div class="body">
+            <span class="cat">Institucional • Editorial • Web</span>
+            <h3>Design no Exército Brasileiro</h3>
+            <p>31 anos de serviço ativo e 4 como PTTC, atuando com design gráfico e desenvolvimento no Departamento de Engenharia e Construção (DEC/DPIMA) e no 7º CTA: peças institucionais, publicações e sistemas web.</p>
+            <div class="tags"><span>Design institucional</span><span>Diagramação</span><span>OutSystems</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="web">
+          <div class="cover c-excel"><div><div class="glyph">Excel →<br>Gráficos</div><div class="sub">App HTML5 • arquivo único</div></div></div>
+          <div class="body">
+            <span class="cat">Front-end</span>
+            <h3>Leitor de Excel com gráficos</h3>
+            <p>Aplicativo que importa planilhas, permite pesquisar e analisar os dados e gera gráficos interativos — tudo num único arquivo HTML5, sem servidor e sem assinatura.</p>
+            <div class="tags"><span>HTML5</span><span>JavaScript</span><span>Offline-first</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="web design">
+          <div class="cover c-aurora"><div><div class="glyph">Aurora<br>Mística</div><div class="sub">Tarot • astrologia • numerologia</div></div></div>
+          <div class="body">
+            <span class="cat">Front-end • Design</span>
+            <h3>Aurora Mística</h3>
+            <p>Produto digital autoral em HTML5: tarot, astrologia, numerologia e compatibilidade, com visual moderno, armazenamento local e funcionamento offline, sem cadastro obrigatório.</p>
+            <div class="tags"><span>Produto digital</span><span>UI design</span><span>Offline</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="design web">
+          <div class="cover c-choco"><div><div class="glyph">LC<br>Chocolates</div><div class="sub">Identidade visual • site</div></div></div>
+          <div class="body">
+            <span class="cat">Design &amp; marca • Web</span>
+            <h3>LC Chocolates</h3>
+            <p>Identidade visual e site para marca de chocolates artesanais: logo, paleta, peças de divulgação e presença digital pensada para vender pelo WhatsApp.</p>
+            <div class="tags"><span>Logo</span><span>Site</span><span>Divulgação</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="design">
+          <div class="cover c-memoria"><div><div class="glyph">Memória<br>no Ar</div><div class="sub">Aromatizantes artesanais</div></div></div>
+          <div class="body">
+            <span class="cat">Design &amp; marca</span>
+            <h3>Memória no Ar</h3>
+            <p>Conceito e identidade de marca para aromatizantes artesanais: nome, posicionamento e linguagem visual delicada, feita para produto presenteável.</p>
+            <div class="tags"><span>Branding</span><span>Conceito</span><span>Embalagem</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="editorial web">
+          <div class="cover c-curso"><div><div class="glyph">Topografia<br>&amp; Agrimensura</div><div class="sub">Curso • material didático</div></div></div>
+          <div class="body">
+            <span class="cat">Editorial • Web</span>
+            <h3>Curso de Auxiliar de Topógrafo</h3>
+            <p>Estrutura de curso híbrido de 180h (120h EAD + 60h práticas): material diagramado, checklists de campo, páginas para WordPress e portal do aluno.</p>
+            <div class="tags"><span>Diagramação</span><span>WordPress</span><span>Portal</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="web design">
+          <div class="cover c-kids"><div><div class="glyph">App<br>Infantil BNCC</div><div class="sub">Alfabetização • matemática</div></div></div>
+          <div class="body">
+            <span class="cat">Front-end • Design</span>
+            <h3>App educacional infantil</h3>
+            <p>Aplicativo offline-first de alfabetização e matemática para crianças de 4 a 8 anos, alinhado à BNCC, com interface lúdica e pensada para uso em sala e em casa.</p>
+            <div class="tags"><span>UX infantil</span><span>Offline-first</span><span>BNCC</span></div>
+          </div>
+        </article>
+
+        <article class="proj reveal" data-cat="design social">
+          <div class="cover c-yt"><div><div class="glyph">Thumbs<br>que clicam</div><div class="sub">Capas • pôsteres • mashups</div></div></div>
+          <div class="body">
+            <span class="cat">Design &amp; marca</span>
+            <h3>Capas, pôsteres e thumbnails</h3>
+            <p>Especialidade da casa: composição cinematográfica de alto contraste, tipografia 3D metálica e neon — capas de álbuns, pôsteres e thumbnails feitas para parar o scroll.</p>
+            <div class="tags"><span>Photoshop</span><span>IA generativa</span><span>Alto CTR</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="filterCount" class="mono" style="color:var(--muted2);font-size:13px;margin-top:18px" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section id="processo">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Como eu trabalho</span>
+        <h2>Do briefing à entrega, <em>sem dor de cabeça</em></h2>
+      </div>
+      <div class="process">
+        <div class="step reveal"><b class="num">1</b><h3>Conversa</h3><p>Você me conta o que precisa, o prazo e onde a peça vai ser usada. Sem formulário complicado.</p></div>
+        <div class="step reveal"><b class="num">2</b><h3>Conceito</h3><p>Defino caminho visual: referências, cores, tipografia e o tom certo para o seu público.</p></div>
+        <div class="step reveal"><b class="num">3</b><h3>Criação</h3><p>Produzo a peça com atenção a alinhamento, contraste e leitura — o detalhe é minha assinatura.</p></div>
+        <div class="step reveal"><b class="num">4</b><h3>Ajustes</h3><p>Você vê, opina e eu refino até ficar do seu jeito. Nada vai para a rua sem seu “aprovado”.</p></div>
+        <div class="step reveal"><b class="num">5</b><h3>Entrega</h3><p>Arquivos finais prontos para imprimir, postar ou publicar — nos formatos certos de cada canal.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAJETÓRIA + FERRAMENTAS -->
+  <section id="trajetoria">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Trajetória</span>
+        <h2>Disciplina militar, <em>olho de designer</em></h2>
+        <p>Mais de três décadas servindo e criando dentro do Exército Brasileiro me ensinaram prazo, padrão e responsabilidade. Hoje aplico isso em cada projeto da LCR Designer.</p>
+      </div>
+
+      <div class="two">
+        <div class="card reveal">
+          <h3>Minha história</h3>
+          <ul class="tl">
+            <li>
+              <span class="when">Exército Brasileiro</span>
+              <b>2º Sargento — 31 anos de serviço ativo + 4 de PTTC</b>
+              <p>Carreira construída com design e tecnologia: peças institucionais, publicações e comunicação visual oficial.</p>
+            </li>
+            <li>
+              <span class="when">DEC / DPIMA • 7º CTA</span>
+              <b>Designer gráfico e desenvolvedor</b>
+              <p>Design e desenvolvimento de softwares e sites internos, incluindo soluções com OutSystems e ferramentas de IA.</p>
+            </li>
+            <li>
+              <span class="when">LCR Designer</span>
+              <b>Marca própria de serviços criativos</b>
+              <p>16 anos de design gráfico, 8 de web design e 3 de redes sociais atendendo projetos de identidade, editorial, social e web.</p>
+            </li>
+            <li>
+              <span class="when">Desde abril de 2026</span>
+              <b>Graduação em Design Digital</b>
+              <p>Formação continuada para unir a experiência prática às técnicas e ferramentas mais atuais do mercado.</p>
+            </li>
+            <li>
+              <span class="when">Hoje</span>
+              <b>Canais e produtos digitais próprios</b>
+              <p>LC Rádio no ar, canais no TikTok, YouTube e Instagram com conteúdo diário, e aplicativos HTML5 autorais.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card reveal" id="ferramentas">
+          <h3>Ferramentas que domino</h3>
+          <div class="tool-group">
+            <h4>Design &amp; editorial</h4>
+            <div class="chips">
+              <span class="hot">CorelDRAW · 15+ anos</span><span>Adobe Illustrator</span><span>Adobe InDesign</span>
+              <span>Adobe Photoshop</span><span>Canva</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h4>Vídeo &amp; 3D</h4>
+            <div class="chips">
+              <span>Adobe Premiere</span><span>Edição de vídeo</span><span>Blender</span><span>Cinema 4D</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h4>Web &amp; front-end</h4>
+            <div class="chips">
+              <span class="hot">HTML5 · CSS · JavaScript</span><span>Bootstrap</span><span>Tailwind CSS</span>
+              <span>GSAP</span><span>WordPress</span><span>Base44</span><span>OutSystems</span><span>Google Apps Script</span>
+            </div>
+          </div>
+          <div class="tool-group">
+            <h4>Inteligência artificial criativa</h4>
+            <div class="chips">
+              <span>Suno</span><span>Gemini</span><span>Midjourney</span><span>DALL·E</span><span>Leonardo AI</span>
+              <span>Prompts avançados</span>
+            </div>
+          </div>
+          <p style="color:var(--muted);font-size:14.5px;margin:6px 0 0">Estudo IA há cerca de 2 anos e uso no fluxo de trabalho para acelerar conceito, imagem e conteúdo — sempre com revisão e acabamento manual. Apelido entre colegas: <b style="color:var(--text)">“Mestre dos Prompts”</b>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section id="diferenciais">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Por que a LCR Designer</span>
+        <h2>O que você ganha <em>contratando o Luis Carlos</em></h2>
+      </div>
+      <div class="diffs">
+        <div class="diff reveal">
+          <div class="ico" aria-hidden="true">🧩</div>
+          <h3>Tudo num profissional só</h3>
+          <p>Logo, diagramação, redes sociais e site conversando entre si, com a mesma identidade — sem ruído entre fornecedores.</p>
+        </div>
+        <div class="diff reveal">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>Meticuloso no detalhe</h3>
+          <p>Tipografia, alinhamento, iluminação e fidelidade de imagem refinados em várias passadas, até atingir o padrão certo.</p>
+        </div>
+        <div class="diff reveal">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>Pronto para usar</h3>
+          <p>Entrego material completo e organizado: arquivo de impressão, arte no tamanho de cada rede e site leve que abre em qualquer celular.</p>
+        </div>
+        <div class="diff reveal">
+          <div class="ico" aria-hidden="true">📴</div>
+          <h3>Funciona até offline</h3>
+          <p>Ferramentas web em arquivo único, sem depender de servidor nem de mensalidade — ideal para empresa que não quer dado fora de casa.</p>
+        </div>
+        <div class="diff reveal">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>Visual cinematográfico</h3>
+          <p>Alto contraste, luz dramática e tipografia de impacto: peças feitas para serem notadas no feed e na rua.</p>
+        </div>
+        <div class="diff reveal">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>Atendimento direto comigo</h3>
+          <p>Você fala com quem cria. Resposta rápida no WhatsApp, linguagem simples e compromisso de prazo de quem serviu 31 anos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" style="padding-bottom:8px">
+    <div class="wrap">
+      <div class="contact reveal">
+        <span class="sec-tag">Vamos criar juntos?</span>
+        <h2>Seu próximo projeto <em>começa com uma conversa</em></h2>
+        <p>Precisa de um logo, de uma revista diagramada, de conteúdo para suas redes ou de um site? Me chama no WhatsApp, conta sua ideia e eu te passo caminho, prazo e orçamento — sem compromisso.</p>
+        <div class="contact-cta">
+          <a class="btn btn-wa" href="https://wa.me/5561981473028?text=Ol%C3%A1%2C%20Luis!%20Vi%20seu%20portf%C3%B3lio%20LCR%20Designer%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">💬 WhatsApp (61) 98147-3028</a>
+          <a class="btn btn-ghost" href="#projetos">Rever projetos</a>
+        </div>
+        <div class="copy-row">
+          <span>Prefere copiar o número?</span>
+          <button class="copy-btn" id="copyPhone" type="button">Copiar (61) 98147-3028</button>
+          <span id="copyMsg" aria-live="polite"></span>
+        </div>
+
+        <div class="socials">
+          <a class="social" href="https://www.instagram.com/lcr20025/" target="_blank" rel="noopener">
+            <small>Instagram LCR Designer</small><b>@lcr20025</b>
+          </a>
+          <a class="social" href="https://www.tiktok.com/@lcrdesignergrafico" target="_blank" rel="noopener">
+            <small>TikTok</small><b>@lcrdesignergrafico</b>
+          </a>
+          <a class="social" href="https://youtube.com/@iaudiohub" target="_blank" rel="noopener">
+            <small>YouTube</small><b>IAudio · @iaudiohub</b>
+          </a>
+          <a class="social" href="https://radio.wexon.com.br/s/lcradio" target="_blank" rel="noopener">
+            <small>LC Rádio ao vivo</small><b>radio.wexon.com.br/s/lcradio</b>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b style="color:var(--text)">LCR Designer</b> — Luis Carlos · Design gráfico, diagramação, redes sociais e front-end</span>
+    <span>Valparaíso de Goiás / Brasília – DF · Atendimento home office para todo o Brasil</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Menu mobile
+  var btn = document.getElementById('menuBtn');
+  var links = document.getElementById('navlinks');
+  btn.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      btn.setAttribute('aria-expanded','false');
+      btn.textContent = '☰';
+    }
+  });
+
+  // Filtro de projetos
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var projects = Array.prototype.slice.call(document.querySelectorAll('.proj'));
+  var count = document.getElementById('filterCount');
+  function applyFilter(name, label){
+    var shown = 0;
+    projects.forEach(function(p){
+      var cats = (p.getAttribute('data-cat') || '').split(' ');
+      var show = name === 'todos' || cats.indexOf(name) !== -1;
+      p.hidden = !show;
+      if(show){ shown++; p.classList.add('in'); }
+    });
+    count.textContent = shown + (shown === 1 ? ' projeto' : ' projetos') + ' em “' + label + '”';
+  }
+  filters.forEach(function(f){
+    f.addEventListener('click', function(){
+      filters.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      f.setAttribute('aria-pressed','true');
+      applyFilter(f.getAttribute('data-filter'), f.textContent.trim());
+    });
+  });
+  applyFilter('todos', 'Todos');
+
+  // Copiar telefone
+  var copyBtn = document.getElementById('copyPhone');
+  var copyMsg = document.getElementById('copyMsg');
+  copyBtn.addEventListener('click', function(){
+    var num = '(61) 98147-3028';
+    function done(){ copyMsg.textContent = 'Número copiado ✓'; }
+    function fail(){ copyMsg.textContent = 'Anote aí: ' + num; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(num).then(done, fail);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = num; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ fail(); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Revelar ao rolar
+  var items = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.08});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
